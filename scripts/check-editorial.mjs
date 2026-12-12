@@ -31,7 +31,7 @@ const PRIORITIES = ['must', 'should', 'could'];
 const ROLES = ['primary', 'backup', 'deeper'];
 const FIT = ['reach', 'barriers', 'readable', 'trust', 'fits_reader', 'actionable'];
 // The fixed ## headings, in page order.
-const SECTIONS = ["What's going on", 'How it works', 'Things to try', 'Where to get help', 'Watch out for', 'This opens up'];
+const SECTIONS = ["What's going on", 'How it works', 'Things to try', 'Where to get help', 'Watch out for', 'Words to know', 'This opens up'];
 const REQUIRED_BY_TYPE = { inner: ["What's going on", 'Things to try'], skill: ['How it works'], service: ['Where to get help'] };
 const LEGACY = ['What it is', 'Why it helps you', 'Good to have first', 'If you only do one thing first'];
 const NON_HEADING_ANSWERS = ['Lead', 'Start here', 'Watch out for'];

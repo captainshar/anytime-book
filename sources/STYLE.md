@@ -38,7 +38,7 @@ Dr. Glenn Patrick Doyle's writing on trauma recovery is the model. What to borro
 
 ### Plain is not the same as simple-minded
 
-We aim for a 6th–8th grade reading level. That's about **sentence and word difficulty**, not idea difficulty. Adult ideas, plain words.
+No page reads above an 8th-grade level. That's a ceiling, not a target: there's no floor, and nobody lengthens sentences to raise a number. It's about **sentence and word difficulty**, not idea difficulty. Adult ideas, plain words.
 
 - Short sentences, mostly under 20 words. But vary the rhythm. A page made only of 6-word sentences sounds like a children's book, and that reads as talking down.
 - **Explaining why takes a longer sentence.** "Because," "so," and "which means" join a fact to its reason. Cut every sentence to eight words and the reasons are the first thing to go. When a line reads like a list of orders, join two sentences with the word that connects them.
@@ -46,7 +46,7 @@ We aim for a 6th–8th grade reading level. That's about **sentence and word dif
 - Talk to the reader as "you."
 - Explain unfamiliar things matter-of-factly. Don't signal that the reader *should* have known, and don't signal that it's remarkable they didn't.
 
-**Where the book is now.** Measured in November 2026, the book averages about a 4th-grade level and 9 words a sentence, and no page reaches 6th grade. Several pages average 7 words. That is below what this guide asks for. It may be right for the First Things pages, whose readers may be learning to read. For the rest, see Part 6: the target is Sharon's to confirm. `node scripts/check-style.mjs --readability` prints the table.
+**Where the book is now.** Measured in November 2026, the book averages about a 4th-grade level and 9 words a sentence, and no page reaches 6th grade. Several pages average 7 words. That's fine (Sharon decided on 2026-12-12 that 8th grade is a ceiling, not a target). The grade is a rough estimate from sentence and word length. It can't see an unexplained word, which is what test readers actually tripped on, so the reader test and the rules on rhythm and on explaining words matter more than the number. `node scripts/check-style.mjs --readability` prints the table.
 
 ### Say what a word means, where it first appears
 
@@ -195,6 +195,12 @@ Grouped under task-shaped ### headings. See Part 4.
 
 Bulleted traps. See below.
 
+## Words to know
+
+Optional. Only on Topics where the reader will meet a lot of terms they need
+to know, like insurance, taxes, benefits, or legal papers. A short bulleted
+list: **Term:** what it means, in one or two plain sentences.
+
 ## This opens up
 
 - [Linked Topic](/area/topic/): a few words on why it's next.
@@ -207,6 +213,7 @@ Rules that go with it:
 - **The `##` headings are the fixed set above**, so readers learn where things are. `###` headings are task-shaped and belong to the Topic.
 - **Teach on the page; link for depth.** If a resource's main advice fits in three sentences, write the three sentences and link the resource for more.
 - **This opens up** is Topic links only, each with a few words on why. No vague outcomes like "Peace of mind."
+- **Words to know never replaces explaining a word where it first appears.** Pages are read alone and readers skim, so the explanation still goes at first use (Part 1). The list is for a reader who wants all the terms in one place before they call or fill in a form. Leave it off pages with only a few new words. (Sharon decided this on 2026-12-12. 6.5's "Insurance words, in plain English" is the model; rename it to Words to know when that page is reworked.)
 
 Pages that haven't been through `/develop` yet still have the old headings. `node scripts/check-editorial.mjs --status` shows which.
 
@@ -331,7 +338,6 @@ Do not guess on these. Write them up in `sources/review/<area-slug>.md` instead:
 - Anything you could not verify, or where official sources disagree.
 - Gaps that need new research: write a ready-to-paste Gemini Deep Research prompt that follows Block A of the prompt pack.
 - Judgment calls about tone, inclusion, or the book's values.
-- **The reading-level target.** This guide says 6th–8th grade. The book measures about 4th, with some pages near 2nd. Either the pages are choppier than intended, or the real target is lower than the guide says, or it differs by Area. That is Sharon's call. Until she makes it, don't shorten sentences further, and don't lengthen them only to raise a number.
 
 ---
 

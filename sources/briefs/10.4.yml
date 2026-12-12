@@ -2,7 +2,7 @@ topic: "10.4"
 page: src/content/docs/fun-rest-and-being-you/protecting-yourself.md
 type: skill
 also: service
-stage: built
+stage: reader-tested
 reader: >
   Someone got hurt in front of them and they didn't know what to do. Or they live
   alone for the first time and want to feel less helpless. Or someone has hurt them
@@ -20,6 +20,7 @@ harms:
   - "A person living with someone who hurts them is not helped by 'fight back' advice. That is safety planning. Send them to the hotline and 9.2."
   - "Weapons and pepper spray: laws differ by state. No advice here; needs a human."
   - "Self-defense marketing that works by frightening people."
+  - "What to do in the moment someone threatens you (moves, when to run or fight) is left out on purpose (STYLE Part 6). A reader in danger now is sent to 911, the Hotline, and 9.2. Decided with Sharon 2026-12-12; q6 asks only what a class teaches."
 not_here:
   - what: "Deciding between 911, urgent care, and waiting"
     topic: "6.3"
@@ -68,12 +69,12 @@ questions:
     answered_in: "Get a CPR and first aid card for a job"
     tested: answered
   - id: q6
-    ask: "How do I protect myself from a person? What does a self-defense class teach?"
+    ask: "What does a self-defense class actually teach? Is it just fighting?"
     priority: must
     from: outline
     was: partly
     answered_in: "What self-defense is"
-    tested: partly
+    tested: answered
   - id: q7
     ask: "How do I tell a good self-defense class from a bad one?"
     priority: must
@@ -103,8 +104,8 @@ audit: >
   self-defense is. First aid and self-defense are two different jobs sharing a page
   (flag for Sharon: first aid may belong in Area 6).
 reader_test:
-  date: 2026-11-12
+  date: 2026-12-12
   by: claude (fresh sessions, page only)
-  result: fail
+  result: pass
   notes: >
-    Three tests, each by a fresh reader with only the page. All readers named saving the two numbers first. After the tests the page gained plain explanations (AED, heel of the hand, tourniquet), Poison Help moved to the top of its group, and a line on what to learn first. Still open: q6, a must. The page says what a class teaches but gives the reader nothing to do before taking one. Tactics were left out on purpose (STYLE Part 6); this needs an empowerment self-defense instructor or a DV advocate. Also thin: q2 tested as answered, but readers asked what the operator says back, whether there are interpreters, and whether calling can get them in trouble. No official source for those could be read (911.gov is outside the session's allowed sites).
+    Three tests, each by a fresh reader with only the page. All readers named saving the two numbers first. After the tests the page gained plain explanations (AED, heel of the hand, tourniquet), Poison Help moved to the top of its group, and a line on what to learn first. Still open: q6, a must. The page says what a class teaches but gives the reader nothing to do before taking one. Tactics were left out on purpose (STYLE Part 6); this needs an empowerment self-defense instructor or a DV advocate. 2026-12-12: Sharon approved narrowing q6 to what a class teaches. Re-tested 2026-12-12 by a fresh reader with the page only: answered ("Most self-defense isn't fighting" and the four things a class teaches). Small gaps it named: "speaking up firmly" and "using your voice to stop someone" read as the same thing; the page doesn't say whether R.A.D. teaches the same four things. Reader-tested is not reviewed: the DV advocate, clinician, and 911 items in sources/review still stand. Also thin: q2 tested as answered, but readers asked what the operator says back, whether there are interpreters, and whether calling can get them in trouble. No official source for those could be read (911.gov is outside the session's allowed sites).

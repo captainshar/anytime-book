@@ -26,7 +26,7 @@ const readability = args.includes('--readability');
 const strict = args.includes('--strict');
 const paths = args.filter((a) => !a.startsWith('--'));
 const MAX_WORDS = 25; // longest sentence before a flag
-const MAX_GRADE = 8.5; // the guide asks for 6th–8th grade
+const MAX_GRADE = 8.5; // 8th grade is a ceiling, not a target (STYLE.md Part 1)
 const SHORT_WORDS = 6; // a "short" sentence
 const SHORT_RUN = 4; // this many short sentences in a row reads as talking down (Part 1)
 const MAX_EMDASH = 2; // "sparingly" (Part 3)
@@ -227,7 +227,7 @@ for (const file of targets) {
 
 	const grade = read.sentences && read.words ? 0.39 * (read.words / read.sentences) + 11.8 * (read.syllables / read.words) - 15.59 : 0;
 	const perSentence = read.sentences ? read.words / read.sentences : 0;
-	if (grade > MAX_GRADE && read.words > 150) hits.push({ n: 1, rule: 'grade', msg: `reads at about grade ${grade.toFixed(1)} (aim for 6 to 8): shorter sentences and shorter words`, text: '' });
+	if (grade > MAX_GRADE && read.words > 150) hits.push({ n: 1, rule: 'grade', msg: `reads at about grade ${grade.toFixed(1)} (the ceiling is 8th grade): shorter sentences and shorter words`, text: '' });
 
 	const rel = relative('.', file).replace(/\\/g, '/');
 	report.push({ rel, grade, perSentence, words: read.words, hits });
@@ -247,7 +247,7 @@ if (readability) {
 	console.log('Grade  Words/sentence  Words  Page');
 	for (const r of report.filter((r) => r.words > 150).sort((a, b) => b.grade - a.grade))
 		console.log(`${r.grade.toFixed(1).padStart(5)}  ${r.perSentence.toFixed(1).padStart(14)}  ${String(r.words).padStart(5)}  ${r.rel}`);
-	console.log('\nGrade is a Flesch-Kincaid estimate. It measures sentence and word length, not whether ideas are clear. Aim for 6 to 8.');
+	console.log('\nGrade is a Flesch-Kincaid estimate. It measures sentence and word length, not whether ideas are clear. Stay at or below 8th grade; there is no floor.');
 } else {
 	console.log(`\n${total} flag(s) in ${targets.length} file(s)${accepted ? `, plus ${accepted} accepted with a style-ok comment` : ''}. Advisory: read each in context before changing it.`);
 }

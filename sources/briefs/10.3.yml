@@ -82,6 +82,11 @@ questions:
     was: missing
     answered_in: "How you'll know you can swim"
     tested: answered
+  - id: q9
+    ask: "I can't swim and I'm at the water with my kid. How do I keep them safe?"
+    priority: must
+    from: editor
+    was: missing
 audit: >
   The strongest of the four pages: real finders, good scripts, a useful Watch out for.
   But the safety content a non-swimmer needs today is in the last section, as traps,
@@ -93,4 +98,4 @@ reader_test:
   by: claude (fresh sessions, page only)
   result: fail
   notes: >
-    Three tests, each by a fresh reader with only the page. All readers named the call-a-pool step first. After the first two tests the page gained a first-lesson account, plain explanations (tread water, Parks and Recreation), what to bring, and Red Cross steps for a swimmer in trouble. Still open: q4, a must. No official page says what happens at a lesson, how long it is, or what to wear, so the page gives one learner's account and the questions to ask a pool. q7: no national rule on swimwear exists; the page gives the question to ask. Both need a swim instructor's answers, or Sharon's, before this page can pass.
+    Three tests, each by a fresh reader with only the page. All readers named the call-a-pool step first. After the first two tests the page gained a first-lesson account, plain explanations (tread water, Parks and Recreation), what to bring, and Red Cross steps for a swimmer in trouble. Still open: q4, a must. No official page says what happens at a lesson, how long it is, or what to wear, so the page gives one learner's account and the questions to ask a pool. q7: no national rule on swimwear exists; the page gives the question to ask. Both need a swim instructor's answers, or Sharon's, before this page can pass. 2026-12-12: Sharon approved adding q9 (must), for a non-swimmer watching a child. The reader moment named this reader, but the page has only one line pointing to a Red Cross course. It needs a section with Red Cross sources, then a test.

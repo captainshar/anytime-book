@@ -8,10 +8,10 @@ The original drafting notes from 2026-10-04 are folded in below where they still
 
 | Topic | Stage | Why |
 | --- | --- | --- |
-| 10.1 Finding What You Enjoy | reader-tested | A cold reader answered all 8 questions from the page. |
-| 10.2 Resting Without Guilt | reader-tested | All 7 answered. |
-| 10.3 Swimming and Water Safety | built | One `must` only partly answered: what happens at a lesson and what to wear. No official source exists that we could read. Needs a swim instructor, or Sharon. |
-| 10.4 Protecting Yourself | built | One `must` only partly answered: how to protect yourself from a person before you've taken a class. Left out on purpose; needs a self-defense instructor or DV advocate. |
+| 10.1 Finding What You Enjoy | built | A cold reader answered the first 8 questions from the page. q9 (added 2026-12-12, a reader whose family still sets the rules) has no section yet. |
+| 10.2 Resting Without Guilt | reader-tested | All 7 musts and shoulds answered. q8 (added 2026-12-12, "Is it selfish to rest?") tested partly. |
+| 10.3 Swimming and Water Safety | built | One `must` only partly answered: what happens at a lesson and what to wear. No official source exists that we could read. Needs a swim instructor, or Sharon. A second `must` (q9, watching a child) was added 2026-12-12 and has no section yet. |
+| 10.4 Protecting Yourself | reader-tested | q6 narrowed on 2026-12-12 to what a class teaches, and re-tested as answered. The expert reviews below still stand. |
 
 The checker holds a page at `built` until every `must` question tests as answered. Two pages failing honestly is the method working.
 
@@ -29,6 +29,15 @@ The checker holds a page at `built` until every `must` question tests as answere
 ### The briefs (two minutes each)
 
 Every reader question in the four briefs is marked `from: editor` except two marked `lived` that came from this file. Nobody has checked them against a real reader. Read `sources/briefs/10.*.yml` and change what's wrong: a wrong `must` question means a wrong page.
+
+On 2026-12-12 Sharon approved four brief fixes:
+
+- **10.1:** added q9, for a reader whose family or faith still sets the rules. The page has no section for it yet, so 10.1 is back at `built`.
+- **10.2:** added q8, "Is it selfish to rest?" A fresh reader found it only partly answered: the page says how to rest around people who call it selfish, but not whether it is.
+- **10.3:** added q9 (must), for a non-swimmer at the water with a child. The page has only one line on it, so it needs a section sourced to the Red Cross.
+- **10.4:** q6 now asks only what a self-defense class teaches, and a fresh reader found it answered, so 10.4 is reader-tested. What to do in the moment stays out on purpose (Part 6 of `STYLE.md`); readers in danger now are sent to 911, the Hotline, and 9.2.
+
+The other 26 guessed questions are still unconfirmed.
 
 ### Values and structure calls
 

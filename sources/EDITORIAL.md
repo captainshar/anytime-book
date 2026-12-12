@@ -137,7 +137,7 @@ Score what passes, 0 to 2 on each line. The number is a way to compare candidate
 | --- | --- | --- | --- |
 | **Reach** | Anyone in the US: national, online, or a national finder | Many places, not all | One state or metro |
 | **Barriers** | Needs nothing, or only a phone call | Needs one of: internet, a smartphone, an account, ID, proof of income, a library card | Needs several, or money up front |
-| **Readable** | Plain words, short, or audio/video. Usable at a 6th–8th grade level. | Readable with effort | Dense, academic, or a wall of text |
+| **Readable** | Plain words, short, or audio/video. Usable at or below an 8th-grade level. | Readable with effort | Dense, academic, or a wall of text |
 | **Trust** | Government, a standards body, or a long-running nonprofit with nothing to sell | Credible, with a shop or upsell beside the free part | One person's site, undated, or sales-led |
 | **Fits this reader** | Assumes no family, no prior knowledge, no faith; made for adults | Fine, with a caveat we can state in **Good to know** | Assumes a life our reader doesn't have |
 | **Actionable** | The first step is obvious within a minute of landing | Takes some hunting | Unclear what to do |
@@ -202,6 +202,9 @@ Resource entries under task-shaped ### headings (STYLE.md Part 4).
 
 ## Watch out for
 **Bold trap.** How to spot it. What to do instead.
+
+## Words to know          (optional; jargon-heavy Topics only)
+**Term:** what it means. Never instead of explaining it at first use.
 
 ## This opens up
 - [Linked Topic](/area/topic/): a few words on why it's next.
