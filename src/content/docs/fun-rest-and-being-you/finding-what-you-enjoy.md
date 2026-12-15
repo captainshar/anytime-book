@@ -45,6 +45,16 @@ Music, dancing, novels, card games, makeup, movies: many groups forbid things th
 
 What you make of what you were taught is your call. You can try something first and decide what you think of it later. [Knowing Who You Are](/your-mind-and-feelings/knowing-who-you-are/) and [Finding Meaning Again](/your-mind-and-feelings/finding-meaning-again/) go further into that.
 
+### If your family or church still sets the rules
+
+Maybe you still live with family, or in a church community, that decides a lot of what you do. Then some things on this page could cause real trouble at home. Only you can judge that risk, and you can wait until it's safer.
+
+The part you can practice now is noticing what you like. It works on things you're already allowed to do. Cook a dish you've never made. Walk a different way home. Try a craft, a puzzle, or a song you haven't tried, from the kinds that are allowed. Afterward, ask the same question: would I do that again?
+
+Some things are usually low-risk, like a walk or a list in your head of things to try someday. A list in your head can't be found. If someone checks your phone, they may also see what you search for.
+
+If breaking a rule at home would get you hurt, locked in, or made to leave home, [Leaving Family Safely](/big-life-decisions/leaving-family-safely/) covers your options. [Boundaries and Saying No](/your-mind-and-feelings/boundaries-and-saying-no/) has words for the smaller conversations.
+
 ## How it works
 
 1. **Make a short list.** Three things is enough. Things you were curious about as a kid. Things you've watched other people do. Anything from the list below.

@@ -9,7 +9,7 @@ sidebar:
   label: "10.3 Swimming and Water Safety"
 ---
 
-Plenty of adults can't swim. U.S. Masters Swimming, a national adult swimming group, says about one-third of US adults can't safely swim the length of a pool. It's a skill, and adult beginner lessons exist to teach it. This page covers how to stay safe near water now, what to do if someone is in trouble, and how to find a lesson.
+Plenty of adults can't swim. U.S. Masters Swimming, a national adult swimming group, says about one-third of US adults can't safely swim the length of a pool. It's a skill, and adult beginner lessons exist to teach it. This page covers how to stay safe near water now, how to watch a child there, and how to find a lesson. It also covers what to do if someone is in trouble.
 
 :::tip[Start here]
 Call one pool near you and say: "Do you have beginner swim lessons for adults? What do they cost? Do you have financial help?" Until you can swim, wear a life jacket near water, stay where a lifeguard is on duty, and don't go in alone.
@@ -30,6 +30,23 @@ These rules come from the American Red Cross.
 Lakes, rivers, and the ocean are harder than a pool. The Red Cross warns about drop-offs where the water gets deep without warning, fast currents even in shallow water, and sudden changes in water temperature.
 
 You don't owe anyone an explanation. "I'm not a swimmer, so I'm wearing this" is enough. So is "I'll stay on the dock."
+
+### If you're at the water with a child
+
+You don't need to swim to keep a child safe. You can't go in after them in deep water, though, so the plan is to keep them from needing help. Some steps come from the American Red Cross or the U.S. Coast Guard, and each one says so.
+
+1. **Watch them the whole time.** The Red Cross says to watch children closely and all the time, even when a lifeguard is there. That holds however well the child swims and however shallow the water is. Put your phone away.
+2. **Put them in a life jacket.** The Red Cross says young children and inexperienced swimmers wear a U.S. Coast Guard-approved life jacket around water. It also says not to count on the life jacket alone. Use a child-size one, and check the stamp and weight label as in [Stay safe before you can swim](#stay-safe-before-you-can-swim). The U.S. Coast Guard says a life jacket that fits is snug and doesn't rise above the wearer's chin or ears. Water wings and pool toys don't count.
+3. **Stay within arm's reach** of a child in the water who can't swim well. If you can't swim, stay in water shallow enough for your child to stand in, right next to them, with your own life jacket on. If they want to go deeper, they wait, or an adult who can swim goes with them. In a lake or river, the Red Cross warns that water can get deep without warning. Keep the child where you can see them clearly.
+4. **If you have to look away, take the child out first.** A bathroom trip, another child, or a phone call all count.
+5. **Pick a place with a lifeguard.** The Red Cross says that even with lifeguards there, you or another adult you trust stays with your children. The lifeguard watches everyone. You watch your child. If there's no lifeguard, everything else on this list matters even more.
+6. **In a group, pick one "water watcher."** That is the adult whose job is to watch the children closely and all the time, with no phone. Decide who it is before anyone gets in.
+7. **Teach the child to ask you** before going near water.
+8. **If a child is missing, check the water first.** The Red Cross says seconds count.
+
+If a child is in trouble and you're within arm's reach in water where you're standing, lift them out. If they're farther away or in deeper water, use [the steps below](#if-someone-is-in-trouble-in-the-water). Shout for the lifeguard, call 911, and reach or throw without going in. If you're alone, call 911 yourself.
+
+The Red Cross has a free online course called "Water Safety for Parents & Caregivers." You can find it on the [Red Cross water safety page](https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/water-safety.html).
 
 ### What an adult lesson is like
 
@@ -68,7 +85,7 @@ Drowning is usually fast and quiet. The Red Cross says to watch for a person who
 - is face down and still
 
 
-1. **Shout for a lifeguard.** If there isn't one, have someone call 911.
+1. **Shout for a lifeguard.** If there isn't one, call 911, or have someone else call.
 2. **Reach or throw. Don't go.** Hold out something long, like a pole or a broom. Or throw something that floats: a life jacket, a cooler, a ball.
 3. **Stay out of the water.** If you go in, you could need rescuing too.
 
@@ -140,7 +157,7 @@ Free life jackets you can borrow at more than 1,500 stations. They are at boat r
 - **How to start:** On the page, click "See the map here" to find a station near you. Take a life jacket and bring it back when you're done.
 - **Good to know:** Not every lake or beach has a station. Check the map before you go.
 
-The safety rules on this page come from the [American Red Cross water safety page](https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/water-safety.html). If you look after children near water, that page has a free online course called "Water Safety for Parents & Caregivers."
+The safety rules on this page come from the [American Red Cross water safety page](https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/water-safety.html).
 
 ## Watch out for
 

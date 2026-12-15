@@ -87,6 +87,8 @@ questions:
     priority: must
     from: editor
     was: missing
+    answered_in: "If you're at the water with a child"
+    tested: answered
 audit: >
   The strongest of the four pages: real finders, good scripts, a useful Watch out for.
   But the safety content a non-swimmer needs today is in the last section, as traps,
@@ -98,4 +100,4 @@ reader_test:
   by: claude (fresh sessions, page only)
   result: fail
   notes: >
-    Three tests, each by a fresh reader with only the page. All readers named the call-a-pool step first. After the first two tests the page gained a first-lesson account, plain explanations (tread water, Parks and Recreation), what to bring, and Red Cross steps for a swimmer in trouble. Still open: q4, a must. No official page says what happens at a lesson, how long it is, or what to wear, so the page gives one learner's account and the questions to ask a pool. q7: no national rule on swimwear exists; the page gives the question to ask. Both need a swim instructor's answers, or Sharon's, before this page can pass. 2026-12-12: Sharon approved adding q9 (must), for a non-swimmer watching a child. The reader moment named this reader, but the page has only one line pointing to a Red Cross course. It needs a section with Red Cross sources, then a test.
+    Three tests, each by a fresh reader with only the page. All readers named the call-a-pool step first. After the first two tests the page gained a first-lesson account, plain explanations (tread water, Parks and Recreation), what to bring, and Red Cross steps for a swimmer in trouble. Still open: q4, a must. No official page says what happens at a lesson, how long it is, or what to wear, so the page gives one learner's account and the questions to ask a pool. q7: no national rule on swimwear exists; the page gives the question to ask. Both need a swim instructor's answers, or Sharon's, before this page can pass. 2026-12-12: Sharon approved adding q9 (must), for a non-swimmer watching a child. The reader moment named this reader, but the page has only one line pointing to a Red Cross course. It needs a section with Red Cross sources, then a test. 2026-12-15: section "If you're at the water with a child" written from Red Cross supervision rules and one Coast Guard fit line. First fresh reader: partly; "stay where you can stand" could mean the adult's depth, and "stay out of the water" could delay lifting a toddler a step away. Fixed: the child's standing depth, take the child out before looking away, lift them out if within arm's reach in standing water, call 911 yourself if alone, the lake drop-off warning. Second fresh reader: answered. Still open for an instructor or Sharon: three of those lines are not from a source (claims c49 to c51, needs-human); what to do first when alone; murky water; whether to go at all with no lifeguard. q4 and q7 are still partly, so the stage stays built.

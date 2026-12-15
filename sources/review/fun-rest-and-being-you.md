@@ -8,9 +8,9 @@ The original drafting notes from 2026-10-04 are folded in below where they still
 
 | Topic | Stage | Why |
 | --- | --- | --- |
-| 10.1 Finding What You Enjoy | built | A cold reader answered the first 8 questions from the page. q9 (added 2026-12-12, a reader whose family still sets the rules) has no section yet. |
-| 10.2 Resting Without Guilt | reader-tested | All 7 musts and shoulds answered. q8 (added 2026-12-12, "Is it selfish to rest?") tested partly. |
-| 10.3 Swimming and Water Safety | built | One `must` only partly answered: what happens at a lesson and what to wear. No official source exists that we could read. Needs a swim instructor, or Sharon. A second `must` (q9, watching a child) was added 2026-12-12 and has no section yet. |
+| 10.1 Finding What You Enjoy | reader-tested | All 9 questions answered. q9 (a reader whose family still sets the rules) got its own section on 2026-12-15 and tested as answered. |
+| 10.2 Resting Without Guilt | reader-tested | All 8 questions answered. q8 ("Is it selfish to rest?") got its own section on 2026-12-15 and tested as answered. |
+| 10.3 Swimming and Water Safety | built | One `must` only partly answered: what happens at a lesson and what to wear. No official source exists that we could read. Needs a swim instructor, or Sharon. A second `must` (q9, watching a child) got a section on 2026-12-15 and tested as answered, but three of its lines need an instructor (see below). |
 | 10.4 Protecting Yourself | reader-tested | q6 narrowed on 2026-12-12 to what a class teaches, and re-tested as answered. The expert reviews below still stand. |
 
 The checker holds a page at `built` until every `must` question tests as answered. Two pages failing honestly is the method working.
@@ -38,6 +38,13 @@ On 2026-12-12 Sharon approved four brief fixes:
 - **10.4:** q6 now asks only what a self-defense class teaches, and a fresh reader found it answered, so 10.4 is reader-tested. What to do in the moment stays out on purpose (Part 6 of `STYLE.md`); readers in danger now are sent to 911, the Hotline, and 9.2.
 
 The other 26 guessed questions are still unconfirmed.
+
+On 2026-12-15 the three missing sections were drafted and each tested by fresh readers (page only):
+
+- **10.1:** "If your family or church still sets the rules": answered.
+- **10.2:** "Is it selfish to rest?", now under What's going on: answered on the second test.
+- **10.3:** "If you're at the water with a child": answered on the second test. Three lines are the editor's, not a source's, and need a swim instructor or Sharon before this page goes live: take the child out before you look away, lift a child out if you're within arm's reach in standing water, and stay where the child can stand (claims c49 to c51). The reader also asked what to do first when alone, what to do in murky water, and whether to go at all with no lifeguard.
+- The new Red Cross, Coast Guard, and Mental Health America quotes were read through a web reader, because those sites were blocked for that session. They are logged as `blocked` in the claims files until someone saves the pages and confirms the exact words.
 
 ### Values and structure calls
 

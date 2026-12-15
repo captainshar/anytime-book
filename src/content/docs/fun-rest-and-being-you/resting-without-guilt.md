@@ -9,7 +9,7 @@ sidebar:
   label: "10.2 Resting Without Guilt"
 ---
 
-Rest is anything that lets your body and mind recover. Sleep is one kind. So is sitting, play, quiet, and time when nobody needs anything from you. If you grew up valued for your work, stopping can bring on guilt, or even panic. This page explains why, what counts as rest, and how to practice it until it gets easier.
+Rest is anything that lets your body and mind recover. Sleep is one kind. So is sitting, play, quiet, and time when nobody needs anything from you. If you grew up valued for your work, stopping can bring on guilt, or even panic. This page explains why, whether rest is selfish, what counts as rest, and how to practice it until it gets easier.
 
 :::tip[Start here]
 Set a timer for five minutes and do one restful thing: sit, lie down, look out a window, or listen to a song. If guilt shows up, let it be there and keep going until the timer ends. If sitting still feels bad, walk slowly for the five minutes instead.
@@ -28,6 +28,14 @@ If resting got you punished, shamed, or called lazy, you learned that stopping i
 So when you sit down now, something like an alarm goes off inside you. It can be guilt, restlessness, or a sudden list of things that have to be done this minute. That alarm is a habit you were trained into. It isn't a fact about you, and it isn't laziness.
 
 A habit like this usually loosens with practice. Each time you rest and nothing bad happens, the alarm has a little less to stand on. This is slow. Count it in weeks.
+
+### Is it selfish to rest?
+
+No. Being tired is reason enough to rest, even if the rest helps nobody else. The guilt that says otherwise is the habit described above, not a fact about you.
+
+If people depend on you, rest also helps them. Mental Health America's burnout page says "taking care of yourself helps you care for others better." Resting doesn't have to mean leaving anyone unsafe. [If you have no time](#if-you-have-no-time) has ways to rest in small gaps.
+
+If you care full time for someone who is sick, disabled, or elderly, ask about **respite care**. That means someone else takes over the caregiving for a while, so you can rest. Mental Health America suggests looking into it when caregiving is part of what's wearing you down. You can ask their doctor or social worker.
 
 ### What counts as rest
 

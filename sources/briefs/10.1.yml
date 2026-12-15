@@ -2,7 +2,7 @@ topic: "10.1"
 page: src/content/docs/fun-rest-and-being-you/finding-what-you-enjoy.md
 type: inner
 also: skill
-stage: built
+stage: reader-tested
 reader: >
   Someone asked "What do you do for fun?" and they had no answer. Or they have free
   time for the first time and it feels empty. Growing up, what they did was assigned,
@@ -88,6 +88,8 @@ questions:
     priority: should
     from: editor
     was: missing
+    answered_in: "If your family or church still sets the rules"
+    tested: answered
 audit: >
   Six resources, all places to find activities (library, online classes, gardening,
   museums). Nothing on how a person who was never allowed to choose finds out what
@@ -99,4 +101,4 @@ reader_test:
   by: claude (fresh session, page only)
   result: pass
   notes: >
-    All 8 questions answered from the page. 3 of 3 readers named a Start here action first. Fixed after the test: explained thrift store, EBT, WIC, and Parks and Recreation; said what to do inside a library; added a no-internet route to Parks and Rec; added how an ordinary group answers questions before you go. Left open: nothing for a reader whose faith or family still limits what they may do (the page is written for people who left); a woman alone in a park. 2026-12-12: Sharon approved adding q9 for that reader. The page has no section for it yet, so the stage is back to built until one is written and q9 is tested.
+    All 8 questions answered from the page. 3 of 3 readers named a Start here action first. Fixed after the test: explained thrift store, EBT, WIC, and Parks and Recreation; said what to do inside a library; added a no-internet route to Parks and Rec; added how an ordinary group answers questions before you go. Left open: nothing for a reader whose faith or family still limits what they may do (the page is written for people who left); a woman alone in a park. 2026-12-12: Sharon approved adding q9 for that reader. The page has no section for it yet, so the stage is back to built until one is written and q9 is tested. 2026-12-15: section "If your family or church still sets the rules" written; q9 tested alone by a fresh reader (page only): answered. Fixed after that test: "needs nobody's permission" became "usually low-risk" (a walk alone can need permission in a strict home), "put out" became "made to leave home", and a line says a checked phone shows searches. Left open: other lines on the page suggest writing things down and dancing "with the door closed", which a reader whose room is checked may not want; the reader found the section far down the page on a phone.

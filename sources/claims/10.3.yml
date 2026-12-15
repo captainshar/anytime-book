@@ -448,3 +448,131 @@ claims:
         quote: But feeling scared can make it hard to think so you don’t sink!
     checked_on: 2026-11-12
     checked_by: claude
+  - id: c40
+    section: If you're at the water with a child
+    text: The Red Cross says to watch children closely and all the time, even when a lifeguard is there.
+    kind: safety
+    risk: high
+    verdict: blocked
+    source_url: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/water-safety/swim-safety.html
+    note: 'Read on 2026-12-15 through a web reader, because this session could not reach the site. Save the page with fetch-source.mjs (or --save from a browser), add the quote, and set confirmed. Lines returned: "Provide close and constant attention to children you are supervising" / "even when a lifeguard is present, no matter how well the child can swim or how shallow the water." / "Avoid distractions including cell phones."'
+    checked_on: 2026-12-15
+    checked_by: claude
+  - id: c41
+    section: If you're at the water with a child
+    text: young children and inexperienced swimmers wear a U.S. Coast Guard-approved life jacket around water
+    kind: safety
+    risk: high
+    verdict: blocked
+    source_url: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/water-safety/swim-safety.html
+    note: 'Read on 2026-12-15 through a web reader, because this session could not reach the site. Save the page with fetch-source.mjs (or --save from a browser), add the quote, and set confirmed. Lines returned: "Have young children or inexperienced swimmers wear U.S. Coast Guard-approved life jackets around water" / "but do not rely on life jackets alone."'
+    checked_on: 2026-12-15
+    checked_by: claude
+  - id: c42
+    section: If you're at the water with a child
+    text: a life jacket that fits is snug and doesn't rise above the wearer's chin or ears
+    kind: safety
+    risk: high
+    verdict: blocked
+    source_url: https://uscgboating.org/recreational-boaters/life-jacket-wear-wearing-your-life-jacket.php
+    note: 'Read on 2026-12-15 through a web reader, because this session could not reach the site. Save the page with fetch-source.mjs (or --save from a browser), add the quote, and set confirmed. U.S. Coast Guard Boating Safety site. Line returned: "will fit snugly and will not allow the lifejacket or buoyancy aid to rise above the wearer''s chin or ears." Also: "Adult-sized lifejackets and buoyancy aids may not work for children."'
+    checked_on: 2026-12-15
+    checked_by: claude
+  - id: c43
+    section: If you're at the water with a child
+    text: Stay within arm's reach of a child in the water who can't swim well.
+    kind: safety
+    risk: high
+    verdict: blocked
+    source_url: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/water-safety/swim-safety.html
+    note: 'Read on 2026-12-15 through a web reader, because this session could not reach the site. Save the page with fetch-source.mjs (or --save from a browser), add the quote, and set confirmed. Line returned: "Stay within an arm''s reach of any weak or inexperienced swimmer who is in the water."'
+    checked_on: 2026-12-15
+    checked_by: claude
+  - id: c44
+    section: If you're at the water with a child
+    text: even with lifeguards there, you or another adult you trust stays with your children
+    kind: safety
+    risk: high
+    verdict: blocked
+    source_url: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/water-safety.html
+    note: 'Read on 2026-12-15 through a web reader, because this session could not reach the site. Save the page with fetch-source.mjs (or --save from a browser), add the quote, and set confirmed. Line returned: "Even if lifeguards are present, you (or another responsible adult) should stay with your children."'
+    checked_on: 2026-12-15
+    checked_by: claude
+  - id: c45
+    section: If you're at the water with a child
+    text: In a group, pick one "water watcher."
+    kind: safety
+    risk: high
+    verdict: blocked
+    source_url: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/water-safety/swim-safety.html
+    note: 'Read on 2026-12-15 through a web reader, because this session could not reach the site. Save the page with fetch-source.mjs (or --save from a browser), add the quote, and set confirmed. Lines returned: "Designate a water watcher whenever in a group setting." and, from the main water safety page, "Be a ''water watcher'' – provide close and constant attention to children you are supervising; avoid distractions including cell phones." "Decide who it is before anyone gets in" is the editor''s.'
+    checked_on: 2026-12-15
+    checked_by: claude
+  - id: c46
+    section: If you're at the water with a child
+    text: Teach the child to ask you before going near water.
+    kind: safety
+    risk: medium
+    verdict: blocked
+    source_url: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/water-safety.html
+    note: 'Read on 2026-12-15 through a web reader, because this session could not reach the site. Save the page with fetch-source.mjs (or --save from a browser), add the quote, and set confirmed. Line returned: "Teach children to always ask permission to go near water."'
+    checked_on: 2026-12-15
+    checked_by: claude
+  - id: c47
+    section: If you're at the water with a child
+    text: If a child is missing, check the water first.
+    kind: safety
+    risk: high
+    verdict: blocked
+    source_url: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/water-safety/swim-safety.html
+    note: 'Read on 2026-12-15 through a web reader, because this session could not reach the site. Save the page with fetch-source.mjs (or --save from a browser), add the quote, and set confirmed. Lines returned: "If a child is missing, check the water first." / "Seconds count in preventing death or disability."'
+    checked_on: 2026-12-15
+    checked_by: claude
+  - id: c48
+    section: If you're at the water with a child
+    text: The Red Cross has a free online course called "Water Safety for Parents & Caregivers."
+    kind: resource
+    risk: low
+    verdict: blocked
+    source_url: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/water-safety.html
+    note: 'Read on 2026-12-15 through a web reader, because this session could not reach the site. Save the page with fetch-source.mjs (or --save from a browser), add the quote, and set confirmed. Line returned: "Our FREE online course helps parents and caregivers learn the basics of water safety."'
+    checked_on: 2026-12-15
+    checked_by: claude
+  - id: c49
+    section: If you're at the water with a child
+    text: If you have to look away, take the child out first.
+    kind: safety
+    risk: high
+    verdict: needs-human
+    note: Not stated by any source read. Needs a swim instructor or Sharon before the page goes live. Follows from the Red Cross rule of close and constant attention; added after a reader test.
+    checked_on: 2026-12-15
+    checked_by: claude
+  - id: c50
+    section: If you're at the water with a child
+    text: If a child is in trouble and you're within arm's reach in water where you're standing, lift them out.
+    kind: safety
+    risk: high
+    verdict: needs-human
+    note: Not stated by any source read. Needs a swim instructor or Sharon before the page goes live. The Red Cross rule elsewhere on the page is reach or throw, don't go. A test reader said that rule, read as absolute, could delay lifting a toddler a step away.
+    checked_on: 2026-12-15
+    checked_by: claude
+  - id: c51
+    section: If you're at the water with a child
+    text: stay in water shallow enough for your child to stand in, right next to them, with your own life jacket on
+    kind: safety
+    risk: high
+    verdict: needs-human
+    note: Not stated by any source read. Needs a swim instructor or Sharon before the page goes live. Combines two Red Cross rules (arm's reach; life jackets for inexperienced swimmers). "Shallow enough for your child to stand in" was added after a reader read "where you can stand" as the adult's depth.
+    checked_on: 2026-12-15
+    checked_by: claude
+  - id: c52
+    section: If you're at the water with a child
+    text: In a lake or river, the Red Cross warns that water can get deep without warning.
+    kind: safety
+    risk: high
+    verdict: confirmed
+    source_url: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/water-safety/lake-river-safety.html
+    quote: Drop-offs that can unexpectedly change water depth.
+    note: Same source and quote as c10, checked 2026-11-12.
+    checked_on: 2026-12-15
+    checked_by: claude

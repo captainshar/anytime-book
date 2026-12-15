@@ -195,3 +195,23 @@ claims:
     note: 'From the MedlinePlus list "Contact your provider right away". Two items from that list are not on the page: "Little or no urine output" and "Recent swelling and weight gain".'
     checked_on: 2026-11-12
     checked_by: claude
+  - id: c17
+    section: Is it selfish to rest?
+    text: taking care of yourself helps you care for others better
+    kind: general
+    risk: low
+    verdict: blocked
+    source_url: https://mhanational.org/resources/burnout-signs-causes-recover/
+    note: 'Read on 2026-12-15 through a web reader, because this session could not reach the site. Save the page with fetch-source.mjs (or --save from a browser), add the quote, and set confirmed. Line the reader returned: "Let go of guilt—taking care of yourself helps you care for others better."'
+    checked_on: 2026-12-15
+    checked_by: claude
+  - id: c18
+    section: Is it selfish to rest?
+    text: Mental Health America suggests looking into it when caregiving is part of what's wearing you down.
+    kind: resource
+    risk: low
+    verdict: blocked
+    source_url: https://mhanational.org/resources/burnout-signs-causes-recover/
+    note: 'Read on 2026-12-15 through a web reader, because this session could not reach the site. Save the page with fetch-source.mjs (or --save from a browser), add the quote, and set confirmed. Line the reader returned: "Look into respite care options or community support services if caregiving is a contributing factor." The definition of respite care on the page is the editor''s.'
+    checked_on: 2026-12-15
+    checked_by: claude
